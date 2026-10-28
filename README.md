@@ -20,6 +20,20 @@
   <img src="https://raw.githubusercontent.com/Heinric/galaxy-profile/main/assets/generated/galaxy-header.svg" width="850"/>
 </div>
 
+### Hi, I'm Henrique 👋
+
+Senior software engineer with 13 years building backend and cloud-native systems. I work mostly with
+**Go and Python** on **AWS, Kubernetes, and Terraform**: event-driven microservices, data pipelines, and
+generative AI features in production (Amazon Bedrock, RAG, tool use). Previously Principal Engineer,
+leading a team of 6; currently building multi-cloud Python services at SAP. Based in Florianópolis, Brazil.
+
+**Featured projects**
+
+- [**platform-lab**](https://github.com/Heinric/platform-lab): multi-cloud platform lab with Terraform,
+  Helm, and Kubernetes (AWS, Azure, and GCP simulated locally), plus tested Python automation and CI
+- [**NoAlab website**](https://github.com/Noalab-Develop/platform): bilingual Next.js site with Terraform-managed
+  Vercel environments and CI ([live](https://noalab.vercel.app/))
+
 <br/>
 
 <div align="center">
