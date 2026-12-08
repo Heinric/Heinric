@@ -31,15 +31,12 @@ not a final step. Based in Florianópolis, Brazil.
 
 **Featured projects**
 
-The AI and security projects are study labs with synthetic data. All six have tests, evals where an LLM
+The AI and security projects are study labs with synthetic data. All five have tests, evals where an LLM
 is involved, and a CI pipeline with security checks (gitleaks, CodeQL, Semgrep, and dependency and
 container scanning).
 
 *AI engineering*
 
-- [**payment-dispute-agent**](https://github.com/Heinric/payment-dispute-agent): LangGraph agent for Pix
-  and card disputes at a digital bank. RAG over internal policies, evals in CI that reward abstaining over
-  guessing, analyst feedback stored as memory, and `interrupt()` so no dispute opens without human approval
 - [**review-insights-agent**](https://github.com/Heinric/review-insights-agent): multi-tenant review analysis
   with map-reduce summarization (about 78% smaller final prompt), hybrid search on PostgreSQL + pgvector,
   a reply agent with human review, an MCP server, and OpenTelemetry tracing with token counts
